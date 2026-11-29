@@ -1,4 +1,3 @@
-r
 t
 
 t### ✔️ . Formação Github Certification da DIO
