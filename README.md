@@ -1,8 +1,6 @@
 r
 t
 y
-u
-i
 o
 ### ✔️ . Formação Github Certification da DIO
 
